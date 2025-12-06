@@ -1,0 +1,12 @@
+Electricity Usage Summary Report
+====================================
+Total units consumed: 274.500
+Number of days recorded: 90
+Average daily consumption: 3.050
+Minimum daily usage: 1.200 on 2025-02-04
+Maximum daily usage: 5.900 on 2025-03-12
+
+Monthly totals:
+  2025-01: 94.500
+  2025-02: 81.700
+  2025-03: 98.300
