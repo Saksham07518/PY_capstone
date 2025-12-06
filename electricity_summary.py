@@ -177,7 +177,6 @@ def export_processed_data(data, filename="electricity_summary_output.csv"):
     print(f"Processed daily data exported to '{filename}'")
 
 def export_summary_report(analysis, filename_txt="electricity_summary_report.txt", filename_csv="electricity_summary_report.csv"):
-    """Write a human-readable text report and a CSV summary for monthly totals."""
     with open(filename_txt, "w", encoding='utf-8') as f:
         f.write("Electricity Usage Summary Report\n")
         f.write("="*36 + "\n")
@@ -202,7 +201,6 @@ def export_summary_report(analysis, filename_txt="electricity_summary_report.txt
     print(f"CSV summary exported to '{filename_csv}'")
 
 def plot_usage_trend(data, filename="usage_plot.png", show_plot=True):
-    """Plot a line chart of date vs units and save it."""
     if not data:
         print("No data to plot.")
         return
@@ -324,3 +322,4 @@ if __name__ == "__main__":
         main_loop()
     except KeyboardInterrupt:
         print("\nInterrupted by user. Exiting.")
+
